@@ -1,0 +1,150 @@
+[10:00:00.000] [INFO] [Main] Starting AUTOSAR Classic LED Button Demo
+[10:00:00.000] [INFO] [Main] Initializing modules
+[10:00:00.000] [INFO] [Port] Initializing Port Driver
+[10:00:00.000] [INFO] [Port] Port Driver initialized successfully
+[10:00:00.000] [INFO] [Dio] Initializing Dio Driver
+[10:00:00.000] [INFO] [Dio] Dio Driver initialized successfully
+[10:00:00.000] [INFO] [IoHwAb] Initializing IoHwAb
+[10:00:00.000] [DEBUG] [Port] Set pin 0 direction to INPUT
+[10:00:00.000] [DEBUG] [Port] Set pin 0 mode to GPIO
+[10:00:00.000] [DEBUG] [Port] Set pin 1 direction to OUTPUT
+[10:00:00.000] [DEBUG] [Port] Set pin 1 mode to GPIO
+[10:00:00.000] [DEBUG] [Dio] Write pin 1 = FALSE
+[10:00:00.000] [INFO] [IoHwAb] IoHwAb initialized successfully
+[10:00:00.000] [INFO] [RTE] Initializing RTE
+[10:00:00.000] [INFO] [RTE] RTE initialized successfully
+[10:00:00.000] [INFO] [ButtonLedController] Initializing ButtonLedController
+[10:00:00.000] [INFO] [ButtonLedController] ButtonLedController initialized successfully
+[10:00:00.000] [INFO] [Scheduler] Initializing Scheduler
+[10:00:00.000] [INFO] [Scheduler] Scheduler initialized successfully
+[10:00:00.000] [INFO] [Scheduler] Periodic task registered
+[10:00:00.000] [INFO] [Scheduler] Starting Scheduler
+[10:00:00.000] [INFO] [Main] Running simulation
+
+[10:00:00.100] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.100] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.100] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:00.100] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:00.100] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:00.100] [DEBUG] [IoHwAb] Read button: 0
+[10:00:00.100] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:00.100] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:00.100] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:00.100] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:00.100] [DEBUG] [Dio] Write pin 1 = FALSE
+
+[10:00:00.200] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.200] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.200] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:00.200] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:00.200] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:00.200] [DEBUG] [IoHwAb] Read button: 0
+[10:00:00.200] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:00.200] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:00.200] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:00.200] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:00.200] [DEBUG] [Dio] Write pin 1 = FALSE
+
+[10:00:00.300] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.300] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.300] [DEBUG] [ButtonLedController] Simulated button press: 1
+[10:00:00.300] [DEBUG] [Dio] Write pin 0 = TRUE
+[10:00:00.300] [DEBUG] [RTE] Read ButtonState: 1
+[10:00:00.300] [DEBUG] [IoHwAb] Read button: 1
+[10:00:00.300] [DEBUG] [Dio] Read pin 0 = TRUE
+[10:00:00.300] [INFO] [ButtonLedController] Processed button state: 1, LED command: 1
+[10:00:00.300] [DEBUG] [RTE] Write LedCommand: 1
+[10:00:00.300] [DEBUG] [IoHwAb] Write LED: 1
+[10:00:00.300] [DEBUG] [Dio] Write pin 1 = TRUE
+
+[10:00:00.400] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.400] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.400] [DEBUG] [ButtonLedController] Simulated button press: 1
+[10:00:00.400] [DEBUG] [Dio] Write pin 0 = TRUE
+[10:00:00.400] [DEBUG] [RTE] Read ButtonState: 1
+[10:00:00.400] [DEBUG] [IoHwAb] Read button: 1
+[10:00:00.400] [DEBUG] [Dio] Read pin 0 = TRUE
+[10:00:00.400] [INFO] [ButtonLedController] Processed button state: 1, LED command: 1
+[10:00:00.400] [DEBUG] [RTE] Write LedCommand: 1
+[10:00:00.400] [DEBUG] [IoHwAb] Write LED: 1
+[10:00:00.400] [DEBUG] [Dio] Write pin 1 = TRUE
+
+[10:00:00.500] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.500] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.500] [DEBUG] [ButtonLedController] Simulated button press: 1
+[10:00:00.500] [DEBUG] [Dio] Write pin 0 = TRUE
+[10:00:00.500] [DEBUG] [RTE] Read ButtonState: 1
+[10:00:00.500] [DEBUG] [IoHwAb] Read button: 1
+[10:00:00.500] [DEBUG] [Dio] Read pin 0 = TRUE
+[10:00:00.500] [INFO] [ButtonLedController] Processed button state: 1, LED command: 1
+[10:00:00.500] [DEBUG] [RTE] Write LedCommand: 1
+[10:00:00.500] [DEBUG] [IoHwAb] Write LED: 1
+[10:00:00.500] [DEBUG] [Dio] Write pin 1 = TRUE
+
+[10:00:00.600] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.600] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.600] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:00.600] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:00.600] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:00.600] [DEBUG] [IoHwAb] Read button: 0
+[10:00:00.600] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:00.600] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:00.600] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:00.600] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:00.600] [DEBUG] [Dio] Write pin 1 = FALSE
+
+[10:00:00.700] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.700] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.700] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:00.700] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:00.700] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:00.700] [DEBUG] [IoHwAb] Read button: 0
+[10:00:00.700] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:00.700] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:00.700] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:00.700] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:00.700] [DEBUG] [Dio] Write pin 1 = FALSE
+
+[10:00:00.800] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.800] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.800] [DEBUG] [ButtonLedController] Simulated button press: 1
+[10:00:00.800] [DEBUG] [Dio] Write pin 0 = TRUE
+[10:00:00.800] [DEBUG] [RTE] Read ButtonState: 1
+[10:00:00.800] [DEBUG] [IoHwAb] Read button: 1
+[10:00:00.800] [DEBUG] [Dio] Read pin 0 = TRUE
+[10:00:00.800] [INFO] [ButtonLedController] Processed button state: 1, LED command: 1
+[10:00:00.800] [DEBUG] [RTE] Write LedCommand: 1
+[10:00:00.800] [DEBUG] [IoHwAb] Write LED: 1
+[10:00:00.800] [DEBUG] [Dio] Write pin 1 = TRUE
+
+[10:00:00.900] [DEBUG] [Scheduler] Executing periodic task
+[10:00:00.900] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:00.900] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:00.900] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:00.900] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:00.900] [DEBUG] [IoHwAb] Read button: 0
+[10:00:00.900] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:00.900] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:00.900] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:00.900] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:00.900] [DEBUG] [Dio] Write pin 1 = FALSE
+
+[10:00:01.000] [DEBUG] [Scheduler] Executing periodic task
+[10:00:01.000] [INFO] [ButtonLedController] Running ButtonLedController task
+[10:00:01.000] [DEBUG] [ButtonLedController] Simulated button press: 0
+[10:00:01.000] [DEBUG] [Dio] Write pin 0 = FALSE
+[10:00:01.000] [DEBUG] [RTE] Read ButtonState: 0
+[10:00:01.000] [DEBUG] [IoHwAb] Read button: 0
+[10:00:01.000] [DEBUG] [Dio] Read pin 0 = FALSE
+[10:00:01.000] [INFO] [ButtonLedController] Processed button state: 0, LED command: 0
+[10:00:01.000] [DEBUG] [RTE] Write LedCommand: 0
+[10:00:01.000] [DEBUG] [IoHwAb] Write LED: 0
+[10:00:01.000] [DEBUG] [Dio] Write pin 1 = FALSE
+[10:00:01.000] [INFO] [ButtonLedController] Completed cycle 1
+
+... (循环重复9次，共10个周期) ...
+
+[10:00:10.000] [INFO] [ButtonLedController] Completed cycle 10
+[10:00:10.000] [INFO] [ButtonLedController] Maximum cycles reached. Stopping.
+[10:00:10.000] [INFO] [Scheduler] Stopping Scheduler
+[10:00:10.000] [INFO] [Main] AUTOSAR Classic LED Button Demo completed
